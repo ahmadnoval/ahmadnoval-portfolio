@@ -17,8 +17,10 @@ export const About = () => {
 
           <div className="rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
             <p className="text-gray-300 mb-6">
-              passionate developer with expertise in building scalable web
-              applications and creating innovative solutions.
+              I'm a Junior Full-stack Web Developer. Experience in independent
+              study, volunteering, and collaborative projects. I'm adaptable and
+              driven, skilled in solving problems and eager to grow and
+              contribute.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -61,10 +63,19 @@ export const About = () => {
               <h3 className="text-xl font-bold mb-4">Education</h3>
               <ul className="list-disc list-inside text-gray-300 space-y-2">
                 <li>
-                  <strong>B.S Computer Science</strong> - XYZ University
+                  <strong>Bachelor of Computer Science</strong> - Nurul Fikri
+                  Terpadu University
                 </li>
                 <li>
-                  <strong>B.S Computer Science</strong> - XYZ University
+                  <strong>
+                    Skilvul #Tech4Impact: Front-End Web Development | Kampus
+                    Merdeka
+                  </strong>{" "}
+                  - PT Impactbyte Educational Technology
+                </li>
+                <li>
+                  <strong>Full-Stack Web Developer | Kampus Merdeka</strong> -
+                  NF Computer (PT. Nurul Fikri Cipta Inovasi)
                 </li>
               </ul>
             </div>
@@ -74,22 +85,19 @@ export const About = () => {
               <div className="space-y-4 text-gray-300">
                 <div>
                   <h4 className="font-semibold">
-                    Software Engineet at BC Corp (2020 - Present)
+                    Astro Computer(2019 - 2020 (6 Months))
                   </h4>
                   <p>
-                    Developed and maintained microservices for cloud-based
-                    applications
+                    working in the cashier field, counting and adding up
+                    purchases
                   </p>
                 </div>
 
                 <div>
                   <h4 className="font-semibold">
-                    Software Engineet at BC Corp (2020 - Present)
+                    Galileo Perdana (Part Time (2 days))
                   </h4>
-                  <p>
-                    Developed and maintained microservices for cloud-based
-                    applications
-                  </p>
+                  <p>clone several company computers for customer use</p>
                 </div>
               </div>
             </div>

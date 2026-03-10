@@ -13,9 +13,13 @@ export const Home = () => {
           </h1>
 
           <p className="text-gray-400 text-lg mb-8 max-w-lg mx-auto">
-            i'am a full-stack developer who loves crafting clean, scalable web
-            application. My goal is to build solutions that offer both
-            exceptional performance and a delightful user experience.
+            I am a full-stack web developer who graduated with a degree in
+            information engineering. Experience working on projects through
+            Independent Study in the Kampus Merdeka program, volunteering, and
+            collaborative projects. As an adaptable learner, I have successfully
+            tackled various problem-solving challenges both individually and as
+            part of a team. I am motivated to continue growing and contributing.
+            Experience
           </p>
           <div className="flex justify-center space-x-4">
             <a

@@ -36,6 +36,7 @@ export const Projects = () => {
               <div className="flex justify-between items-center">
                 <a
                   href="https://github.com/Metyu2035/Medical-KM"
+                  target="blank"
                   className="text-blue-400 hover:text-blue-300 transition-colors my-4"
                 >
                   {" "}
@@ -83,7 +84,11 @@ export const Projects = () => {
               </h3>
               <p className="text-gray-400 mb-4">
                 {" "}
-                A chat that i made myself in my spare time
+                A website application built using react technology, with
+                generates knowledge & approaches about art and literacy. This
+                remedial rogram involves several activities that include and
+                understanding of art on millennium art, and practice in graphic
+                printing
               </p>
               <div>
                 {["React"].map((tech, key) => (
